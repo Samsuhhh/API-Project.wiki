@@ -1,5 +1,3 @@
-## AirBnb Store Shape:
-
 _BEGINNER_
 
 ```js

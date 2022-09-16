@@ -1,5 +1,3 @@
-# FEATURES
-
 ## SPOTS
 
 ## REVIEWS

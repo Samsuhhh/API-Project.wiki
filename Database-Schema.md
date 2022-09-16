@@ -1,0 +1,1 @@
+<a href="https://drive.google.com/uc?export=view&id=1SJMI2sQQBCeSfY68NiBgDBNu7GBJmtEg"><img src="https://drive.google.com/uc?export=view&id=1SJMI2sQQBCeSfY68NiBgDBNu7GBJmtEg" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
